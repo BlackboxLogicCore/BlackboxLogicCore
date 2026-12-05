@@ -1,13 +1,28 @@
-# RHODIUM GERMANY
+# Rhodium Germany Global IT
+<sub>Made in Germany</sub>
 
-**Technologie für prüfbare Datenprozesse.**
+**Verifizierte Datenintegrität, Resilienz und nachvollziehbare Zeitstempel-Nachweise für Unternehmen und Forschungspartner.**
 
-Eine eigenständige, modular aufgebaute Technologieplattform für Privatpersonen und Unternehmen. Im Mittelpunkt stehen kontrollierte Datenübergabe, Integrität und Versiegelung, Wiederherstellung und Doppelprüfung, Ausfallsicherheit, geschützte Aufbewahrung sowie Datenprozess-Effizienz.
+Rhodium Germany Global IT entwickelt unabhängige Software-Infrastruktur für kritische Datenprozesse. Im Mittelpunkt stehen die **Reduktion komplexer Datenströme auf das Wesentliche**, kryptografische **Doppelprüfung**, fälschungssichere **Zeitstempel** sowie **kompromissloser Datenschutz** ohne Abfluss sensibler Informationen.
 
-Die sechs Prüfbereiche können für einen individuell vereinbarten Pilot kombiniert werden. Verfügbarkeit und Funktionsumfang werden vorab bestätigt.
+---
 
-**[Jetzt kostenlos direkt testen](https://rhodium-germany.de/#pilot)** – lokale SHA-256-Dateiprüfung und Bytevergleich, ohne Anmeldung, E-Mail oder Upload. Kein Zugang zur geschützten Kerntechnologie.
+### Kernbereiche im B2B- & Lizenzmodell
 
-[Website und kostenloser Dateitest](https://rhodium-germany.de/) · [Impressum](https://rhodium-germany.de/impressum.html) · [Datenschutz](https://rhodium-germany.de/datenschutz.html)
+* **Datenreduktion & Musterabgleich:** Verdichtung mehrdimensionaler Daten- und Informationsströme auf ein belastbares Minimum für Industrie, Finanzwesen, Telekommunikation und Forschung.
+* **Doppelprüfung & Integrität:** Automatisierte Mehrfach-Verifikation und kryptografische Prüfsummen für geschäftskritische Bestände und Übergaben.
+* **Nachvollziehbare Zeitstempel:** Revisionssichere Dokumentation von Zuständen, Prüfungen und Wiederherstellungsprozessen.
+* **Geschützte Aufbewahrung & Resilienz:** Ausfallsichere Konzept- und Schutzpakete für sensible Unternehmensdaten – modular kombinierbar im Pilot- oder Lizenzbetrieb.
 
-Dieses Repository ist ein öffentliches Schaufenster, kein Zugang zum geschützten System. Die Website ermöglicht keine verbindliche Bestellung oder Zahlung.
+---
+
+### Direkter Zugang & Kontakt
+
+* **Offizielle Website:** [rhodium-germany.de](https://rhodium-germany.de/)
+* **Kostenloser lokaler Dateitest:** [rhodium-germany.de/#pilot](https://rhodium-germany.de/#pilot) *(lokale Prüfung ohne Anmeldung, E-Mail oder Upload)*
+* **Rechtliches & Datenschutz:** [rhodium-germany.de/rechtliches.html](https://rhodium-germany.de/rechtliches.html)
+* **B2B- & Lizenzanfragen:** kontakt@rhodium-germany.de
+
+---
+
+*Hinweis: Dieses Profil dient als öffentliches Informations- und Referenz-Schaufenster. Es gewährt keinen Zugriff auf interne Systeme oder geschützte Quellstrukturen.*
