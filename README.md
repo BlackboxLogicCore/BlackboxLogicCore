@@ -11,3 +11,5 @@ Die sechs Prüfbereiche können für einen individuell vereinbarten Pilot kombin
 [Website und kostenloser Dateitest](https://rhodium-germany.de/) · [Impressum](https://rhodium-germany.de/impressum.html) · [Datenschutz](https://rhodium-germany.de/datenschutz.html)
 
 Dieses Repository ist ein öffentliches Schaufenster, kein Zugang zum geschützten System. Die Website ermöglicht keine verbindliche Bestellung oder Zahlung.
+
+Der Nachweis zur Wiederherstellung des RSA-Schlüssels des Eigentümers steht noch aus: [Nachweisstand und Prüfverfahren](RHODIUM-RSA-SCHLUESSEL-NACHWEIS.md).
