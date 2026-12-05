@@ -68,4 +68,4 @@ Nach einem erfolgreichen Lauf kann die erzeugte JSON-Datei (sie enthält keine G
 4. **Optional Hardware-Schutz** (Smartcard, FIDO2/YubiKey oder HSM) für den späteren Signaturschlüssel, wie vom BSI empfohlen.
 5. **Widerrufsplan:** Dokumentieren, wie ein kompromittierter Schlüssel ersetzt und Partnern ein neuer öffentlicher Schlüssel mitgeteilt wird.
 
-[Zurück zur Übersicht](README.md) · [Technische Evidenz und Resilienz](RHODIUM-EVIDENCE-AND-RESILIENCE-20261120.md)
+[Zurück zur Übersicht](README.md)

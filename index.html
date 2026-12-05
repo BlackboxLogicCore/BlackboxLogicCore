@@ -1,2 +1,245 @@
-<!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Rhodium Germany – technische Datenintegrität, Wiederherstellung und B2B-Prüfleistungen."><title>Rhodium Germany | Technologie und B2B-Leistungen</title><style>body{margin:0;background:#0c1423;color:#f1f5fb;font:17px/1.6 system-ui,Arial,sans-serif}main{max-width:1050px;margin:auto;padding:48px 22px}h1{font-size:clamp(2rem,6vw,4rem);line-height:1.15}h2{margin-top:42px}a{color:#90d9ff}header{border-bottom:1px solid #354359;padding:18px 22px}header div{max-width:1050px;margin:auto;font-weight:700}.lead{font-size:1.2rem;color:#c5d7e8}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:14px}.card{background:#18283e;border:1px solid #324860;border-radius:12px;padding:20px}.card h3{margin-top:0}.cta{display:inline-block;background:#a9e5ff;color:#071524;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px}footer{border-top:1px solid #354359;margin-top:55px;padding-top:20px;color:#b9c8d9}small{color:#b9c8d9}</style></head><body><header><div>RHODIUM GERMANY</div></header><main><h1>Technologie für überprüfbare Datenprozesse.</h1><p class="lead">Rhodium Germany bietet abgeschlossene, kundenspezifische technische Leistungen für Datenintegrität, Speicheroptimierung, Wiederherstellung und nachvollziehbare Prüfungen.</p><p><a class="cta" href="mailto:info@rhodium-germany.tech?subject=Rhodium%20Germany%20B2B-Anfrage">Geschäftliche Anfrage senden</a></p><h2>Leistungsbereiche</h2><div class="grid"><section class="card"><h3>Datenintegrität</h3><p>Bestände kontrolliert vergleichen, Abweichungen erkennen und Prüfergebnisse dokumentieren.</p></section><section class="card"><h3>Wiederherstellung</h3><p>Wiederhergestellte Daten anhand vereinbarter Referenzen und Prüfkriterien überprüfen.</p></section><section class="card"><h3>Speicheroptimierung</h3><p>Geeignete Datenbestände auf messbare Optimierungsmöglichkeiten untersuchen.</p></section><section class="card"><h3>Technische Benchmarks</h3><p>Leistung, Integrität und Wiederanlauf unter definierten Bedingungen messen.</p></section><section class="card"><h3>Kontrollierte Datenübergaben</h3><p>Vollständigkeit und Integrität beim Datenaustausch nachvollziehbar prüfen.</p></section><section class="card"><h3>B2B-Pilotprojekte</h3><p>Abgegrenzte technische Erprobungen und individuell vereinbarte Leistungsangebote.</p></section></div><h2>Prüfnachweise</h2><p>Ausgewählte öffentliche Dokumentation ist im <a href="https://github.com/BlackboxLogicCore/BlackboxLogicCore/blob/main/RHODIUM-GERMANY-PUBLIC-BENCHMARK-EVIDENCE.md">Benchmark-Register</a> und in der <a href="https://github.com/BlackboxLogicCore/BlackboxLogicCore/blob/main/RHODIUM-GERMANY-PLATFORM.md">Plattformübersicht</a> einsehbar. Ergebnisse aus eigenen Prüfungen sind von unabhängigen Zertifizierungen zu unterscheiden. Geschützte technische Komponenten bleiben vertraulich.</p><h2>Zusammenarbeit</h2><p>Leistungsumfang und Bedingungen werden vorab schriftlich abgestimmt. Angebote: Preis auf Anfrage. Keine automatischen Bestellungen oder Zahlungen.</p><p><a class="cta" href="mailto:info@rhodium-germany.tech?subject=Anfrage%20technische%20Zusammenarbeit">Kontakt aufnehmen</a></p><footer><strong>Rhodium Germany</strong><p>Kontakt: <a href="mailto:info@rhodium-germany.tech">info@rhodium-germany.tech</a></p><small>Unabhängige technische Leistungen. Keine Offenlegung geschützter Verfahren.</small></footer></main></body></html>
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rhodium Germany – Modularer Prüf- und Integritäts-Baukasten</title>
+  <meta name="description" content="Deterministische SHA-256-Integritätsprüfung, doppelter Ausfallschutz, KI-Prüfsysteme und revisionsfähige Freeze-Nachweise von Rhodium Germany.">
+  <style>
+    :root{--bg:#0b0f14;--surface:#121821;--surface-alt:#17202c;--border:#263242;--text:#e6edf3;--muted:#9aa7b8;--accent:#7cc4fa;--ok:#3fb950;--radius:10px;--maxw:1080px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;font-size:16px}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 24px}
+    header{border-bottom:1px solid var(--border);background:rgba(11,15,20,.94);position:sticky;top:0;z-index:10}
+    .nav-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+    .brand{font-weight:700;font-size:1.05rem;letter-spacing:.04em;color:var(--text)}
+    .nav-links{display:flex;flex-wrap:wrap;gap:20px;font-size:.92rem}
+    .nav-links a{color:var(--muted)}
+    .nav-links a:hover{color:var(--text);text-decoration:none}
+    .hero{padding:64px 0 52px;border-bottom:1px solid var(--border)}
+    .badge{display:inline-block;font-size:.8rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--accent);background:rgba(124,196,250,.1);border:1px solid rgba(124,196,250,.28);padding:5px 12px;border-radius:999px;margin-bottom:20px}
+    h1{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.2;margin-bottom:18px;letter-spacing:-.02em}
+    .hero p{max-width:820px;color:var(--muted);font-size:1.03rem;margin-bottom:14px}
+    .cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+    .btn{display:inline-block;padding:12px 20px;border-radius:8px;font-weight:600;font-size:.95rem;border:1px solid var(--border)}
+    .btn-primary{background:var(--accent);color:#08111b;border-color:var(--accent)}
+    .btn-primary:hover{text-decoration:none;opacity:.92}
+    .btn-secondary{background:var(--surface);color:var(--text)}
+    .btn-secondary:hover{text-decoration:none;border-color:var(--accent)}
+    section{padding:52px 0;border-bottom:1px solid var(--border)}
+    h2{font-size:1.5rem;margin-bottom:12px;letter-spacing:-.01em}
+    .section-intro{color:var(--muted);max-width:800px;margin-bottom:26px}
+    .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+    .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+    .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:10px}
+    .card h3{font-size:1.06rem;color:var(--text)}
+    .card p{color:var(--muted);font-size:.95rem}
+    .step-num{display:inline-block;font-size:.8rem;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+    .callout{background:var(--surface-alt);border-left:4px solid var(--accent);border-radius:6px;padding:16px 20px;margin-bottom:24px;color:var(--text);font-size:.98rem}
+    .protocol-box{background:#070a0e;border:1px solid var(--border);border-radius:var(--radius);padding:20px;overflow-x:auto;margin-top:24px}
+    .protocol-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px;font-size:.85rem;color:var(--muted)}
+    .status-pill{color:var(--ok);border:1px solid rgba(63,185,80,.35);background:rgba(63,185,80,.1);padding:3px 10px;border-radius:999px;font-weight:600;font-size:.78rem}
+    pre{font-family:Consolas,"Courier New",monospace;font-size:.88rem;line-height:1.55;color:#d6e2ee;white-space:pre}
+    .price-tag{font-size:1.3rem;font-weight:700;color:var(--accent)}
+    .price-sub{font-size:.85rem;color:var(--muted);font-weight:500}
+    footer{padding:38px 0 52px;color:var(--muted);font-size:.92rem}
+    .footer-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+    .footer-block{display:flex;flex-direction:column;gap:6px}
+    .footer-title{color:var(--text);font-weight:600}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-bar">
+      <div class="brand">RHODIUM GERMANY</div>
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a href="#einsatzfaelle">Einsatzfälle</a>
+        <a href="#ablauf">Ablauf</a>
+        <a href="#bausteine">Bausteine</a>
+        <a href="#nachweis">Nachweis</a>
+        <a href="#preise">Lizenzen</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="badge">Deterministische SHA-256-Prüfung · ExitCode 0 bei bestandenen Läufen</div>
+        <h1>Modularer Prüf- und Integritäts-Baukasten</h1>
+        <p>Mit Rhodium Germany prüfen und sichern Unternehmen kritische Dateien, Backups, KI-Prüfstände und technische Messreihen so, dass Abweichungen und Manipulationsrisiken konsequent auf das Minimum reduziert werden.</p>
+        <p>Das System ergänzt bestehende IT-Sicherheit als spezialisierte Integritäts-, Prüf- und Wiederherstellungsschicht, ohne Firewalls oder Netzwerkabwehr zu ersetzen. Jeder Durchlauf arbeitet deterministisch mit SHA-256, liefert bei bestandenen Läufen ExitCode 0 samt reproduzierbarem Prüfbeleg und kommt ohne Eingriff in die bestehende Kunden-Infrastruktur oder Offenlegung interner Logik aus.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:kontakt@rhodium-germany.de?subject=Anfrage%20Rhodium%20Germany%20Erstzugang">Erstzugang anfragen</a>
+          <a class="btn btn-secondary" href="https://github.com/BlackboxLogicCore/rhodium-zero-point" target="_blank" rel="noopener noreferrer">Öffentliches Prüf-Gate (GitHub)</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="einsatzfaelle">
+      <div class="container">
+        <h2>Konkrete Einsatzfälle</h2>
+        <p class="section-intro">Klare Anwendungsbereiche für IT-Leitung, Revision, Betrieb und Entwicklung – überall dort, wo Datenstände nachweisbar unverändert und wiederherstellbar bleiben müssen.</p>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Prüfung von Backups und Wiederherstellungen</h3>
+            <p>Nachweis vor und nach einer Rückspielung, dass archivierte Dateien bitgenau identisch geblieben sind und keine stillen Datenfehler oder Manipulationen vorliegen.</p>
+          </article>
+          <article class="card">
+            <h3>Cloud- und Server-Migrationen</h3>
+            <p>Bestandsaufnahme vor und nach einem Systemumzug inklusive sauberer Trennung zwischen tatsächlich lesbaren Dateien und blockierten, gesperrten oder nicht erreichbaren Cloud-Pfaden.</p>
+          </article>
+          <article class="card">
+            <h3>Audit-Vorbereitung und Beweissicherung</h3>
+            <p>Revisionsfähige, reproduzierbare Bestandsdokumentation kritischer Verzeichnisse, Manifeste und Protokolle mit eigenständigem Freeze-Nachweis.</p>
+          </article>
+          <article class="card">
+            <h3>KI-Prüfstände und technische Messreihen</h3>
+            <p>Reproduzierbarer Soll-Ist-Abgleich von Trainingsdaten, Modellständen sowie Sensor-, Prüfstands- und Telemetriedaten.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ablauf">
+      <div class="container">
+        <h2>Prüfablauf in drei Schritten</h2>
+        <p class="section-intro">Jeder Prüflauf folgt einer festen, nachvollziehbaren Kette – ohne stille Auslassungen und mit klarem Abbruch bei Abweichungen.</p>
+        <div class="grid-3">
+          <article class="card">
+            <span class="step-num">Schritt 01</span>
+            <h3>Erfassung und Pfadtrennung</h3>
+            <p>Das System erfasst den vereinbarten Datenbestand und trennt lokal lesbare Dateien sauber von blockierten, gesperrten oder externen Cloud-Pfaden, damit keine Scheinsicherheit entsteht.</p>
+          </article>
+          <article class="card">
+            <span class="step-num">Schritt 02</span>
+            <h3>Doppelte SHA-256-Verifizierung</h3>
+            <p>Jede erfasste Datei wird deterministisch zweifach per SHA-256 geprüft und gegen definierte Prüfregeln sowie bestehende Sollstände abgeglichen.</p>
+          </article>
+          <article class="card">
+            <span class="step-num">Schritt 03</span>
+            <h3>Unveränderlicher Freeze-Nachweis</h3>
+            <p>Am Ende entsteht ein geschlossenes Prüfprotokoll, das selbst mit einer eigenen SHA-256-Prüfsumme versiegelt wird – mit ExitCode 0 ausschließlich bei bestandenen Läufen.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="bausteine">
+      <div class="container">
+        <h2>Modulare Bausteine im geschlossenen Gesamtprogramm</h2>
+        <p class="section-intro">Kunden wählen gezielt die benötigten Bausteine aus und nutzen im Hintergrund direkt die dokumentiert geprüfte Gesamtstruktur von Rhodium Germany.</p>
+        <div class="grid-2">
+          <article class="card">
+            <h3>RHODIUM Security</h3>
+            <p>Doppelter Ausfallschutz, Tresor, RSA-Signatur und Integritätsprüfung: Kritische Dateien, Archive und Manifeste werden in gekapselter Umgebung abgesichert. Der doppelte Ausfallschutz umfasst zwei eigenständige Prüfwege – die geordnete Übernahme durch einen Ersatzprozess sowie die bitgenaue Wiederherstellung aus dem Tresor.</p>
+          </article>
+          <article class="card">
+            <h3>RHODIUM KI-Prüfsysteme</h3>
+            <p>KI-Ausgaben, Trainings- oder Prüfdatenstände und Modell-Läufe werden deterministisch gegen einen definierten Ausgangs- oder Sollstand abgeglichen (SHA-256-Nachweis und ExitCode 0 bei bestandenen Läufen), um Reproduzierbarkeit und unveränderte Datenstände nachzuweisen.</p>
+          </article>
+          <article class="card">
+            <h3>RHODIUM Prüfsysteme für Technik, Sensorik und Messdaten</h3>
+            <p>Umfangreiche technische Datenströme aus Turbinen-, Fahrzeug-, Prüfstands- oder Telemetrie-Umgebungen werden verlustarm verarbeitet und auf bitgenaue Identität geprüft.</p>
+          </article>
+          <article class="card">
+            <h3>RHODIUM Anomalie- und Auffälligkeitsprüfung</h3>
+            <p>Strukturierte Auswertung laufender oder archivierter Datenreihen auf statistische Abweichungen als eigenständig hinzubuchbares Erweiterungsmodul.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="nachweis">
+      <div class="container">
+        <h2>Dokumentierter Nachweisstand und Kundenpilot</h2>
+        <div class="callout">
+          Dokumentierte Roundtrip-Tests belegen die bit-identische Wiederherstellung der geprüften Dateien. Im Kundenpilot prüfen wir zusätzlich den Wiederanlauf aus dem Tresor und die RSA-Signatur des Prüfmanifests.
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Ersatzprozess-Übernahme</h3>
+            <p>Dokumentierter Failover- und Wiederaufnahmelauf zur Prüfung, dass laufende Aufgaben bei einem Prozessausfall geordnet übernommen werden.</p>
+          </article>
+          <article class="card">
+            <h3>Rückspiel- und Manipulationsprüfung</h3>
+            <p>Dokumentierte Roundtrip- und Integritätsläufe auf realen Archiv-, Sensor- und Telemetriedaten zur nachweisbaren Erkennung unveränderter Stände und gezielter Manipulationen.</p>
+          </article>
+          <article class="card">
+            <h3>Tresor-Wiederanlauf und RSA im Pilot</h3>
+            <p>Gemeinsamer Nachweis aus vollständiger Wiederherstellung, Bytevergleich und RSA-Signaturprüfung direkt am vereinbarten Pilotstand.</p>
+          </article>
+        </div>
+
+        <div class="protocol-box" aria-label="Anonymisiertes Muster-Prüfprotokoll">
+          <div class="protocol-head">
+            <span>Anonymisiertes Muster-Prüfprotokoll (Auszug)</span>
+            <span class="status-pill">ExitCode 0 · Bestandener Lauf</span>
+          </div>
+<pre>RHODIUM GERMANY | PRÜF- UND FREEZE-PROTOKOLL (ANONYMISIERTES MUSTER)
+====================================================================
+Prüf-ID                  : RG-AUDIT-20261126-MUSTER
+Prüfverfahren            : Doppelte SHA-256-Verifizierung + Pfadprüfung
+Geprüfter Umfang         : 43 Einträge gesamt
+  - Lokal lesbar geprüft : 30 Dateien (30/30 bitgenau bestätigt)
+  - Blockiert / getrennt : 13 Cloud- oder Fremdpfade (sauber protokolliert)
+SHA-256 Lauf 1 = Lauf 2  : True (keine Abweichung)
+Manipulations-/Fehlerfund: 0 im lesbaren Bestand
+Freeze-Beleg erstellt    : FREEZE-PRUEFBELEG-20261126.txt
+Freeze-SHA-256           : [ANONYMISIERT - 64-STELLIGER SHA-256-WERT]
+GesamtDurchgehendOK      : True
+ExitCode                 : 0 (nur bei bestandenem Lauf)</pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="preise">
+      <div class="container">
+        <h2>Leistungsstufen und Lizenzmodell</h2>
+        <p class="section-intro">Klar abgegrenzte Stufen für den Einstieg, den regulären Firmenbetrieb und individuell kalkulierte Großumgebungen.</p>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Gratis-Live-Check</h3>
+            <div class="price-tag">0 EUR</div>
+            <p>10 protokollierte SHA-256-Prüfläufe mit Prüfbeleg (ExitCode 0 bei bestandenen Läufen) zum risikofreien Kennenlernen – aktuell als direkter Erstzugang über kontakt@rhodium-germany.de.</p>
+          </article>
+          <article class="card">
+            <h3>Business-Audit-Block</h3>
+            <div class="price-tag">79 EUR</div>
+            <p>1.000 protokollierte SHA-256-Prüfläufe inklusive Zeitstempel-Protokoll für laufende Audits und interne Nachweise.</p>
+          </article>
+          <article class="card">
+            <h3>Pro-Lizenz</h3>
+            <div class="price-tag">249 EUR <span class="price-sub">/ Monat – fest gedeckelt</span></div>
+            <p>Bis zu 10.000 protokollierte SHA-256-Prüfläufe pro Monat für eine feste produktive Instanz beziehungsweise ein Team – planbar begrenzt für den regulären Firmenbetrieb.</p>
+          </article>
+          <article class="card">
+            <h3>Enterprise &amp; Großvolumen</h3>
+            <div class="price-tag">Auf Anfrage <span class="price-sub">– individuelle Kalkulation</span></div>
+            <p>Für Konzerne, Banken, Rechenzentren und kritische Großinfrastrukturen mit hohem Durchsatz. Die Jahreslizenz richtet sich nach messbaren Leistungsgrößen wie verarbeitetem Datenvolumen, Anzahl der produktiven Prüf-Instanzen oder Server-Umgebungen – auf Wunsch mit vorgelagertem, klar begrenztem Pilotlauf.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="kontakt">
+    <div class="container footer-grid">
+      <div class="footer-block">
+        <div class="footer-title">Anbieter</div>
+        <div>Rhodium Germany – Kai Kuhnert, Dortmund</div>
+        <div>Web: <a href="https://rhodium-germany.de">rhodium-germany.de</a></div>
+      </div>
+      <div class="footer-block">
+        <div class="footer-title">Kontakt und Prüf-Gate</div>
+        <div>E-Mail: <a href="mailto:kontakt@rhodium-germany.de">kontakt@rhodium-germany.de</a></div>
+        <div>GitHub: <a href="https://github.com/BlackboxLogicCore/rhodium-zero-point" target="_blank" rel="noopener noreferrer">github.com/BlackboxLogicCore/rhodium-zero-point</a></div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
