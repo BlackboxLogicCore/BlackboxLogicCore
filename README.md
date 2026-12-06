@@ -1,9 +1,9 @@
-# Rhodium Germany Global IT
+# Rhodium Germany
 <sub>Made in Germany</sub>
 
 **Verifizierte Datenintegrität, Resilienz und nachvollziehbare Zeitstempel-Nachweise für Unternehmen und Forschungspartner.**
 
-Rhodium Germany Global IT entwickelt unabhängige Software-Infrastruktur für kritische Datenprozesse. Im Mittelpunkt stehen die **Reduktion komplexer Datenströme auf das Wesentliche**, kryptografische **Doppelprüfung**, fälschungssichere **Zeitstempel** sowie **kompromissloser Datenschutz** ohne Abfluss sensibler Informationen.
+Rhodium Germany entwickelt unabhängige Software-Infrastruktur für kritische Datenprozesse. Im Mittelpunkt stehen die **Reduktion komplexer Datenströme auf das Wesentliche**, kryptografische **Doppelprüfung**, fälschungssichere **Zeitstempel** sowie **kompromissloser Datenschutz** ohne Abfluss sensibler Informationen.
 
 ---
 
